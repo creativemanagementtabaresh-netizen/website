@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1">
+      <stop offset="0" stop-color="#0a2a6b" />
+      <stop offset="1" stop-color="#1b9aaa" />
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" rx="24" fill="url(#bg)" />
+  <circle cx="320" cy="170" r="70" fill="rgba(255,255,255,0.18)" />
+  <path d="M320 120c-28 0-50 22-50 50 0 36 50 90 50 90s50-54 50-90c0-28-22-50-50-50zm0 68a18 18 0 1 1 0-36 18 18 0 0 1 0 36z" fill="#fff" />
+  <text x="320" y="320" font-size="20" text-anchor="middle" fill="#fff" font-family="Poppins, sans-serif">View on Google Maps</text>
+</svg>
